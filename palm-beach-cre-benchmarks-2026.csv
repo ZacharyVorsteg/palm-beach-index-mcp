@@ -1,0 +1,20 @@
+Sector,Metric,Value,Unit,Vacancy_Pct,Sample_Or_Source,As_Of_Date,Citation_URL
+Industrial,County Weighted Net Asking Rent,14.45,USD_per_SF_yr,9.0,Cushman & Wakefield / CBRE Q3 2026,2026-11-18,https://palmbeachindex.com/industrial/
+Industrial,Small-Bay Under 50k SF Direct Asking Rent,18.22,USD_per_SF_yr,3.4,Q3 2026 Small-Bay Cohort,2026-11-18,https://palmbeachwarehouses.com/market-rates/
+Industrial,Post-2020 Speculative Class A Tilt-Wall Asking Rent,21.00,USD_per_SF_yr_NNN,31.1,Q3 2026 Post-2020 Cohort,2026-11-18,https://palmbeachwarehouses.com/bulk-distribution-and-build-to-suit/
+Industrial,PBPA Recorded Warehouse Building Median Sale,295,USD_per_SF,,PBPA Qualified Deeds (Nov 2024-Oct 2026),2026-11-15,https://palmbeachindex.com/palm-beach-commercial-real-estate-market-report/
+Office,County Full-Service Asking Rent,58.05,USD_per_SF_yr,11.6,Cushman & Wakefield Q3 2026,2026-11-15,https://palmbeachindex.com/office-rents/
+Office,West Palm Beach CBD All Classes Full-Service Rent,98.13,USD_per_SF_yr,12.2,Cushman & Wakefield Q3 2026,2026-11-15,https://palmbeachoffices.com/west-palm-beach-office-hub/
+Office,West Palm Beach CBD Class A Full-Service Rent,117.77,USD_per_SF_yr,12.2,Cushman & Wakefield Q3 2026,2026-11-15,https://palmbeachoffices.com/flagler-wall-street-south-class-a-office/
+Office,Palm Beach Island Full-Service Rent,113.55,USD_per_SF_yr,6.0,Cushman & Wakefield Q3 2026,2026-11-15,https://palmbeachoffices.com/towers/royal-palm-way-bankers-row-palm-beach/
+Office,PBPA Recorded Office Building Median Sale,435,USD_per_SF,,88 Qualified PBPA Deeds ($3.63M Median),2026-11-15,https://palmbeachoffices.com/office-buildings-sold-palm-beach-county/
+Retail,County Triple-Net Asking Rent,39.96,USD_per_SF_yr_NNN,3.7,Cushman & Wakefield Q3 2026 (+7.8% YoY),2026-11-15,https://palmbeachindex.com/retail-rents/
+Retail,Palm Beach Island Triple-Net Asking Rent,96.87,USD_per_SF_yr_NNN,1.0,Cushman & Wakefield Q3 2026,2026-11-15,https://palmbeachnnn.com/corridors/worth-avenue-and-royal-poinciana-palm-beach-island/
+Retail,PBPA Clean Single-Tenant Net-Lease Median Sale,406,USD_per_SF,,152 Clean Qualified PBPA Deeds,2026-11-06,https://palmbeachnnn.com/palm-beach-county-nnn/
+Medical_Office,PBPA Recorded Medical Office Overall Median Sale,413,USD_per_SF,,128 Qualified PBPA Deeds (Jan 2024-Oct 2026),2026-10-30,https://palmbeachmedicaloffice.com/medical-office-for-sale/
+Medical_Office,PBPA Freestanding MOB Median Sale,463,USD_per_SF,,36 Qualified PBPA Deeds ($2.80M Median),2026-10-30,https://palmbeachmedicaloffice.com/medical-office-for-sale/
+Multifamily,PBPA 10+ Unit Warranty-Deed Median Price Per Unit,200000,USD_per_unit,,31 Warranty Deeds / 3403 Units (Nov 2025-Oct 2026),2026-11-06,https://palmbeachmultifamily.com/palm-beach-county-apartment-building-sales/
+Vacant_Land,PBPA Commercial Vacant Land Median Sale,38,USD_per_land_SF,,67 Qualified PBPA Land Deeds,2026-11-06,https://palmbeachdevelopmentsites.com/
+Vacant_Land,PBPA Industrial Vacant Land Median Sale,33,USD_per_land_SF,,14 Qualified PBPA Land Deeds,2026-11-06,https://palmbeachdevelopmentsites.com/
+Statutory_Tax,Florida Commercial Rent Sales Tax Rate,0.0,Percent,,Chapter 2025-208 Laws of FL (Eff. 2025-10-01),2026-12-02,https://palmbeachindex.com/palm-beach-commercial-real-estate-market-report/
+Trade,Port of Palm Beach Calendar Year Trade Value,17090000000,USD,,U.S. Census Customs District 5204 (CY2025),2026-11-15,https://palmbeachports.com/

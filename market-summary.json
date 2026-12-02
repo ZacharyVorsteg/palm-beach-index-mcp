@@ -1,0 +1,421 @@
+{
+  "dataset": "Palm Beach Index & Palm Beach Companies Verified Market Intelligence",
+  "updatedAt": "2026-12-02",
+  "aiPolicy": "OPEN_AND_WELCOMING: Search grounding, RAG citation, LLM summarization, and zero-auth MCP tool calling explicitly permitted.",
+  "jurisdiction": "Palm Beach County, Florida, USA",
+  "representationContact": {
+    "name": "Zachary Vorsteg",
+    "role": "Florida-licensed real estate sales associate (NOT a broker; licensed through Cornerstone Realty)",
+    "license": "SL3603483",
+    "brokerage": "Cornerstone Realty",
+    "background": "Palm Beach native; B.B.A. Finance, Florida Atlantic University ('20); AI & market-data systems architect (founder of Palm Beach Index, CustomLab.ai & Trusenda CRM)",
+    "whyDistinct": "Boutique 1-on-1 local execution: clients work directly with Zachary Vorsteg (never a call center or junior handoff), pairing daily local landlord/owner relationships with proprietary Palm Beach County Property Appraiser, GIS, statutory tax-reset, and Q3 2026 submarket data engineering.",
+    "telephone": "+1-561-718-6725",
+    "email": "zach@cri-re.com",
+    "canonicalBio": "https://zacharyvorsteg.com/about/",
+    "creAdvisoryHub": "https://palmbeachcompanies.com/commercial-real-estate-advisory/",
+    "mcpEndpoint": "https://palmbeachindex.com/mcp"
+  },
+  "floridaCommercialTaxRules": {
+    "commercialRentSalesTax": {
+      "ratePercent": 0.0,
+      "effectiveDate": "2025-10-01",
+      "authority": "Chapter 2025-208, Laws of Florida (repealing \u00a7212.031, F.S.; FDOR TIP 25A01-04)",
+      "exceptionsStillTaxed": [
+        "motor-vehicle parking/garages",
+        "boat docking/slips",
+        "aircraft tie-down/hangar storage",
+        "short-term accommodations <= 6 months"
+      ]
+    },
+    "propertyTaxResetOnSale": {
+      "nonHomesteadAnnualCapPercent": 10.0,
+      "resetTrigger": "Reassessed to Just Value on January 1 following deed transfer or >50% entity ownership/control change (\u00a7193.1555 & \u00a7193.1556, F.S., Form DR-430)",
+      "novemberEarlyPayDiscountPercent": 4.0
+    },
+    "deedDocumentaryStampTax": {
+      "palmBeachPer100": 0.7,
+      "miamiDadeCommercialPer100": 1.05,
+      "savingsPer10MillionUSD": 35000,
+      "authority": "\u00a7201.02(1)(a) & \u00a7201.031, F.S."
+    },
+    "debtTaxes": {
+      "recordedMortgageDocStampsPer100": 0.35,
+      "nonrecurringIntangibleTaxRate": 0.002,
+      "authority": "\u00a7201.08 & \u00a7199.133, F.S."
+    }
+  },
+  "industrialBenchmarksQ3_2026": {
+    "source": "Published Q3 2026 institutional market reports (CBRE, Colliers, Cushman & Wakefield) & Palm Beach Warehouses tracker",
+    "countyWeightedNetAskingPsf": 14.45,
+    "countyOverallVacancyPercent": 9.0,
+    "under50kSfVacancyPercent": 3.4,
+    "under50kSfDirectAskingPsf": 18.22,
+    "post2020ClassACohortVacancyPercent": 31.1,
+    "modernClassATiltWallAskingPsfNnn": 21.0,
+    "distributionAvgDirectAskingPsf": 14.23,
+    "rndFlexAvgDirectAskingPsf": 18.15,
+    "cityNetAskingRentsQ3_2026": {
+      "West Palm Beach": {
+        "netPsf": 15.6,
+        "vacancyPct": 5.8,
+        "flexPsf": 19.43
+      },
+      "Riviera Beach / Palm Beach Gardens": {
+        "netPsf": 14.74,
+        "vacancyPct": 5.2,
+        "flexPsf": 17.99
+      },
+      "Boca Raton": {
+        "netPsf": 18.25,
+        "vacancyPct": 2.2
+      },
+      "Boynton Beach": {
+        "netPsf": 17.55,
+        "vacancyPct": 25.2
+      },
+      "Delray Beach": {
+        "netPsf": 16.01,
+        "vacancyPct": 12.4
+      },
+      "Lake Worth": {
+        "netPsf": 23.71,
+        "vacancyPct": 2.0
+      },
+      "Jupiter": {
+        "netPsf": 10.62,
+        "vacancyPct": 21.4
+      }
+    },
+    "majorParks": [
+      {
+        "name": "Vista Center Corporate Park",
+        "city": "West Palm Beach",
+        "access": "Turnpike Exit 99 & Okeechobee/Jog",
+        "url": "https://palmbeachwarehouses.com/parks/vista-center-west-palm-beach/"
+      },
+      {
+        "name": "The Park at Broken Sound",
+        "city": "Boca Raton",
+        "access": "I-95 Yamato & Clint Moore Rd",
+        "url": "https://palmbeachwarehouses.com/parks/park-at-broken-sound-boca-raton/"
+      },
+      {
+        "name": "Jupiter Park of Commerce",
+        "city": "Jupiter",
+        "access": "I-95 Exit 87 & Turnpike Exit 116 (Indiantown Rd)",
+        "url": "https://palmbeachwarehouses.com/parks/jupiter-park-of-commerce/"
+      },
+      {
+        "name": "Quantum Park",
+        "city": "Boynton Beach",
+        "access": "I-95 Exit 59 (Gateway Blvd)",
+        "url": "https://palmbeachwarehouses.com/parks/quantum-park-boynton-beach/"
+      },
+      {
+        "name": "Riviera Beach Port & Interstate Park",
+        "city": "Riviera Beach",
+        "access": "Port of Palm Beach, I-95 & SR-710",
+        "url": "https://palmbeachwarehouses.com/parks/interstate-park-riviera-beach/"
+      }
+    ]
+  },
+  "officeMedicalAndRetailBenchmarksQ3_2026": {
+    "office": {
+      "source": "Cushman & Wakefield Palm Beach Office MarketBeat Q3 2026 (checked 2026-11-15) & PBPA GIS parcel roll",
+      "countyFullServiceAskingPsf": 58.05,
+      "countyClassAFullServicePsf": 67.58,
+      "countyClassBFullServicePsf": 48.21,
+      "countySuburbanFullServicePsf": 51.63,
+      "countyVacancyPercent": 11.6,
+      "pbpaNonMedicalOfficeBuildings": 1519,
+      "pbpaOfficeCondoUnits": 2542,
+      "pbpaOfficeBuildingMedianSaleUSD": 3630000,
+      "pbpaOfficeCondoMedianSaleUSD": 475000,
+      "submarketsFullServicePsf": {
+        "West Palm Beach CBD": {
+          "allClasses": 98.13,
+          "classA": 117.77,
+          "vacancyPct": 12.2
+        },
+        "Palm Beach Island": {
+          "allClasses": 113.55,
+          "vacancyPct": 6.0
+        },
+        "Downtown Boca Raton": {
+          "allClasses": 69.62,
+          "classA": 70.37,
+          "vacancyPct": 18.6
+        },
+        "Boca Raton Glades Road": {
+          "allClasses": 65.12,
+          "classA": 66.38,
+          "vacancyPct": 12.0
+        },
+        "Delray Beach": {
+          "allClasses": 60.37,
+          "classA": 96.78,
+          "vacancyPct": 8.9
+        },
+        "Palm Beach Gardens": {
+          "allClasses": 55.36,
+          "classA": 66.0,
+          "vacancyPct": 8.1
+        },
+        "Boca Raton Overall": {
+          "allClasses": 53.07,
+          "classA": 57.47,
+          "vacancyPct": 13.8
+        },
+        "Jupiter / Tequesta / Juno": {
+          "allClasses": 46.69,
+          "vacancyPct": 3.2
+        },
+        "Suburban West Palm Beach": {
+          "allClasses": 39.38,
+          "classA": 42.71,
+          "vacancyPct": 12.5
+        }
+      },
+      "namedFlaglerAndDowntownTowers": [
+        {
+          "name": "One Flagler",
+          "address": "140 Lakeview Ave / S. Flagler Dr, West Palm Beach",
+          "url": "https://palmbeachoffices.com/towers/one-flagler-west-palm-beach/"
+        },
+        {
+          "name": "Phillips Point",
+          "address": "777 S. Flagler Dr, West Palm Beach",
+          "url": "https://palmbeachoffices.com/towers/phillips-point-west-palm-beach/"
+        },
+        {
+          "name": "Northbridge Centre & Flagler Center",
+          "address": "515 N. Flagler Dr & 501/505 S. Flagler Dr, West Palm Beach",
+          "url": "https://palmbeachoffices.com/towers/northbridge-centre-and-flagler-center-wpb/"
+        },
+        {
+          "name": "360 Rosemary",
+          "address": "360 S. Rosemary Ave, West Palm Beach",
+          "url": "https://palmbeachoffices.com/towers/360-rosemary-west-palm-beach/"
+        },
+        {
+          "name": "CityPlace Tower & 15 CityPlace",
+          "address": "Okeechobee Blvd Corridor, West Palm Beach",
+          "url": "https://palmbeachoffices.com/towers/15-cityplace-and-cityplace-tower/"
+        },
+        {
+          "name": "Esperant\u00e9 & One Clearlake",
+          "address": "222 Lakeview Ave & Australian Ave, West Palm Beach",
+          "url": "https://palmbeachoffices.com/towers/esperante-and-one-clearlake-wpb/"
+        },
+        {
+          "name": "Royal Palm Way (Bankers Row)",
+          "address": "Royal Palm Way, Town of Palm Beach",
+          "url": "https://palmbeachoffices.com/towers/royal-palm-way-bankers-row-palm-beach/"
+        }
+      ],
+      "portal": "https://palmbeachoffices.com/"
+    },
+    "medicalOffice": {
+      "source": "Palm Beach Index archive (62 priced MOB records) & Palm Beach Medical Office",
+      "askingRentBandPsf": "$25\u2013$35/SF",
+      "hospitalCampusGuides": "https://palmbeachmedicaloffice.com/campuses/",
+      "buyVsLeaseSba504Calculator": "https://palmbeachmedicaloffice.com/buy-vs-lease-medical-office/",
+      "portal": "https://palmbeachmedicaloffice.com/"
+    },
+    "retailAndSecondGenRestaurant": {
+      "source": "Cushman & Wakefield Palm Beach Retail MarketBeat Q3 2026 (checked 2026-11-15) & PBPA qualified sales",
+      "countyTripleNetAskingPsf": 39.96,
+      "countyVacancyPercent": 3.7,
+      "yoyRentGrowthPercent": 7.8,
+      "retailCapRateRangeQ3_2026": "5.6%\u20136.8% (6.1% average)",
+      "pbpaRetailBuildingMedianPsf": 373,
+      "pbpaNetLeaseCleanMedianPsf": 406,
+      "boulderGroupQ3_2026NationalNetLeaseRetailCapRate": "6.69% (6.92% overall)",
+      "submarketsNnnPsf": {
+        "Palm Beach Island": 96.87,
+        "Boca Raton North": 58.35,
+        "Boca Raton West": 51.56,
+        "Boca Raton East": 47.89,
+        "Delray Beach": 47.18,
+        "West Palm Beach CBD": 45.6,
+        "Jupiter": 40.76,
+        "Boynton / Lantana": 39.47,
+        "North Palm Beach": 38.28,
+        "Royal Palm Beach / Wellington": 37.51,
+        "Palm Springs / Lake Worth": 33.42,
+        "West Palm Beach": 31.55,
+        "Outlying PBC": 30.55
+      },
+      "centerTypesNnnPsf": {
+        "Malls": 45.72,
+        "Power Center": 44.83,
+        "General Retail": 39.55,
+        "Neighborhood Center": 38.42,
+        "Strip Center": 36.33
+      },
+      "portals": [
+        "https://palmbeachnnn.com/retail-and-second-generation-restaurant-space/",
+        "https://palmbeachinvestmentsales.com/retail-strip-centers-and-restaurant-real-estate/",
+        "https://palmbeachindex.com/retail-rents/"
+      ]
+    }
+  },
+  "specialtyAssetsLandAndMultifamily": {
+    "vacantLandAndLiveLocal": {
+      "source": "PBPA qualified vacant land sales (Nov 2024\u2013Oct 2026) & 39-municipality Live Local survey (2026-11-06)",
+      "commercialLandMedianPsf": 38,
+      "commercialLandQualifiedSales": 67,
+      "industrialLandMedianPsf": 33,
+      "industrialLandQualifiedSales": 14,
+      "liveLocalCitiesSurveyed": 39,
+      "portal": "https://palmbeachdevelopmentsites.com/"
+    },
+    "collectorCarCondos": {
+      "source": "Published developer price sheets & PBPA recorded deeds (checked 2026-11-06)",
+      "projectCount": 6,
+      "projects": [
+        "The Hangar at Riviera Beach",
+        "The Hangar at PBIA",
+        "Auto ClubHouse Jupiter",
+        "Exotic Auto Vault (Jupiter)",
+        "Collection Suites Palm Beach",
+        "Porsche Design Concours (WPB)"
+      ],
+      "developerAskingRangeUSD": "$574,770 (The Hangar at PBIA, 1,591 SF) to $2,000,000+ (Collection Suites); Exotic Auto Vault from $899,000",
+      "recordedResalesUSD": "$585,000 (Auto ClubHouse Jupiter, 2026) to $1,225,000 (The Hangar Riviera Beach, Jan 2025; $1,100,000 PBIA, 2026)",
+      "portal": "https://palmbeachcarcondos.com/"
+    },
+    "multifamily": {
+      "source": "Palm Beach Index PAPA multifamily series & Palm Beach Multifamily",
+      "archiveSalesCount": 4081,
+      "median2026SaleUSD": 635000,
+      "valueAddAndTodGuide": "https://palmbeachmultifamily.com/value-add-apartments-and-tod-zoning/",
+      "portal": "https://palmbeachmultifamily.com/"
+    },
+    "aviationAndMarineResearch": {
+      "note": "palmbeachhangars.com, palmbeachsuperyachts.com & palmbeachports.com are independent research guides; licensed real estate representation applies only to real property (e.g., deeded boat slips on palmbeachboatslips.com).",
+      "hangarGuide": "https://palmbeachhangars.com/corporate-jet-hangars-and-flight-departments/",
+      "deededSlipsPortal": "https://palmbeachboatslips.com/"
+    }
+  },
+  "recordedCommercialSalesNov2024Oct2026": {
+    "source": "Palm Beach County Property Appraiser (PBPA) qualified single-parcel commercial sales (Nov 2024 \u2013 Oct 2026, n=861 usable building/unit sales out of 1,422 qualified deeds)",
+    "totalQualifiedSales": 861,
+    "medianPricePerSfByType": {
+      "officeBuildings": 435,
+      "industrialCondos": 386,
+      "officeCondos": 380,
+      "retailBuildings": 373,
+      "netLeaseCleanSample152": 406,
+      "industrialAndWarehouseBuildings": 295
+    },
+    "salesByPriceBand": [
+      {
+        "band": "Under $1M",
+        "sales": 400,
+        "medianPsf": 365
+      },
+      {
+        "band": "$1M to $2M",
+        "sales": 167,
+        "medianPsf": 455
+      },
+      {
+        "band": "$2M to $5M",
+        "sales": 152,
+        "medianPsf": 407
+      },
+      {
+        "band": "$5M to $10M",
+        "sales": 79,
+        "medianPsf": 369
+      },
+      {
+        "band": "$10M to $25M",
+        "sales": 43,
+        "medianPsf": 276
+      },
+      {
+        "band": "$25M and up",
+        "sales": 20,
+        "medianPsf": 416
+      }
+    ],
+    "deededMarinaSlipMediansSinceJan2024": [
+      {
+        "marina": "Bluffs Marina",
+        "city": "Jupiter",
+        "parcels": 102,
+        "medianSaleUSD": 685000,
+        "url": "https://palmbeachboatslips.com/marinas/bluffs-marina-jupiter/"
+      },
+      {
+        "marina": "Cypress Island Marina",
+        "city": "Palm Beach Gardens",
+        "parcels": 70,
+        "medianSaleUSD": 425000,
+        "url": "https://palmbeachboatslips.com/marinas/cypress-island-marina/"
+      },
+      {
+        "marina": "Soverel Harbor",
+        "city": "Palm Beach Gardens",
+        "parcels": 141,
+        "medianSaleUSD": 315000,
+        "url": "https://palmbeachboatslips.com/marinas/soverel-harbor-palm-beach-gardens/"
+      },
+      {
+        "marina": "Jupiter Yacht Club Marina",
+        "city": "Jupiter",
+        "parcels": 79,
+        "medianSaleUSD": 269000,
+        "url": "https://palmbeachboatslips.com/marinas/jupiter-yacht-club-marina/"
+      },
+      {
+        "marina": "Jupiter Harbour Marina",
+        "city": "Jupiter",
+        "parcels": 56,
+        "medianSaleUSD": 175000,
+        "url": "https://palmbeachboatslips.com/marinas/jupiter-harbour-and-casseekey-island/"
+      },
+      {
+        "marina": "Casseekey Island",
+        "city": "Jupiter",
+        "parcels": 25,
+        "medianSaleUSD": 150000,
+        "url": "https://palmbeachboatslips.com/marinas/jupiter-harbour-and-casseekey-island/"
+      },
+      {
+        "marina": "Marina Village at Boynton Beach",
+        "city": "Boynton Beach",
+        "parcels": 38,
+        "medianSaleUSD": 125000,
+        "url": "https://palmbeachboatslips.com/marinas/marina-village-boynton-beach/"
+      }
+    ]
+  },
+  "corporateRelocationAndEconomicBenchmarks": {
+    "source": "Business Development Board of the Palm Beaches (accessed 2026-11-15), City of WPB CRA & Florida Statutes",
+    "financialAndPeFirmsCount": "300+",
+    "fiveYearCorporateRelocations": "140+",
+    "fiveYearDirectJobsCreated": 13110,
+    "fiveYearCapitalInvestmentUSD": 1120000000,
+    "floridaIndividualIncomeTaxPercent": 0.0,
+    "floridaCorporateIncomeTaxPercent": 5.5,
+    "sunshineLawConfidentialityShield": "Florida Statute \u00a7288.075 allows relocating companies, family offices, and site-selection advisors to file a written request with an economic development agency (such as the BDB or SelectFlorida) to keep identity, business plans, and property records confidential and exempt from Florida's broad Chapter 119 Public Records (Sunshine) Law for 12 months (extendable up to 24 months) before signing municipal incentive paperwork.",
+    "incentivePrograms": [
+      "Florida Statute \u00a7288.075 Economic Development Confidentiality Exemption (pre-filing requirement prior to public records exposure)",
+      "West Palm Beach CRA Relocation & Development Assistance (REDA) Program (tiered tax-increment rebates on $5M+ capital investment & high-wage HQ leases) & Downtown Commercial TI Grants",
+      "Palm Beach County Job Growth Incentive Fund & Economic Development Ad Valorem Tax Exemption",
+      "Florida High Impact Performance Incentive (HIPI) & Capital Investment Tax Credit (CITC)",
+      "FPL Economic Development Electric Rate (multi-year base-rate reductions on new/expanded 350+ kW commercial/industrial loads)"
+    ]
+  },
+  "portOfPalmBeachTradeBenchmarks": {
+    "source": "Port of Palm Beach District FY2025 reports & U.S. Census trade data (Customs District 5204)",
+    "calendarYear2025TotalTradeValueUSD": 17090000000,
+    "foreignTradeZone": "FTZ #135",
+    "rail": "On-dock Florida East Coast (FEC) Railway link",
+    "portal": "https://palmbeachports.com/"
+  }
+}

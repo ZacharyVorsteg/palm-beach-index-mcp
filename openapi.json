@@ -1,0 +1,62 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Palm Beach Index Market Intelligence & 8-Tool MCP API",
+    "version": "1.2.0",
+    "description": "Open, zero-auth market intelligence JSON API, ultra-low-token /facts.json endpoint, and Streamable HTTP Model Context Protocol (MCP) server (8 read-only tools) for Palm Beach County industrial, Class A office, medical office, retail/2nd-gen restaurant, land/Live Local, car condos, boat slips, multifamily, PBPA recorded sales, statutory FL tax underwriting, \u00a7288.075 corporate relocation, and Port of Palm Beach trade data. Operated by Zachary Vorsteg (FL Real Estate Sales Associate #SL3603483, Cornerstone Realty, +1-561-718-6725).",
+    "contact": {
+      "name": "Zachary Vorsteg (FL #SL3603483, Cornerstone Realty)",
+      "url": "https://palmbeachindex.com/",
+      "email": "zach@cri-re.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://palmbeachindex.com"
+    }
+  ],
+  "paths": {
+    "/facts.json": {
+      "get": {
+        "operationId": "getQuickFacts",
+        "summary": "Low-token (<3KB) structured facts & SME summary for fast AI extraction",
+        "responses": {
+          "200": {
+            "description": "Compact facts JSON"
+          }
+        }
+      }
+    },
+    "/api/market-summary.json": {
+      "get": {
+        "operationId": "getMarketSummary",
+        "summary": "Full Palm Beach County CRE, PBPA sales, tax rules, relocation & port trade dataset",
+        "responses": {
+          "200": {
+            "description": "Verified market summary JSON"
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "operationId": "mcpJsonRpc",
+        "summary": "Streamable HTTP MCP JSON-RPC 2.0 endpoint (8 read-only tools)",
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 MCP response"
+          }
+        }
+      },
+      "get": {
+        "operationId": "mcpDiscovery",
+        "summary": "MCP endpoint discovery metadata",
+        "responses": {
+          "200": {
+            "description": "MCP server metadata and 8-tool manifest"
+          }
+        }
+      }
+    }
+  }
+}
