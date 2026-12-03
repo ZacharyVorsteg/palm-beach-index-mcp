@@ -1,6 +1,6 @@
 # Palm Beach Index — Remote MCP Server (`v1.4.0`) & Open CRE Dataset (`CC BY 4.0`)
 
-Zero-authentication, read-only **Streamable HTTP Model Context Protocol (MCP) server (`v1.4.0`)** and open **CSV / JSON** market datasets for **Palm Beach County, Florida** commercial real estate, public-record deed transfers (`n = 861`), statutory tax underwriting, municipal zoning/parking/TI build-out rules, corporate HQ relocation, and seaport trade.
+Zero-authentication, read-only **Streamable HTTP Model Context Protocol (MCP) server (`v1.4.0`)** and open **CSV / JSON** market datasets for **Palm Beach County, Florida** commercial real estate, public-record deed transfers (`n = 861`), post-sale property tax reset & NNN occupancy-cost math, municipal zoning/parking/TI build-out rules, corporate HQ relocation, and seaport trade.
 
 Maintained by **Zachary Vorsteg** (Palm Beach native; B.B.A. Finance, FAU '20; Florida-licensed real estate sales associate `#SL3603483` with **Cornerstone Realty**).
 
