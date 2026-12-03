@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "io.github.ZacharyVorsteg/palm-beach-index",
-  "description": "Zero-auth remote Streamable HTTP MCP server (8 tools) for Palm Beach County commercial real estate rents (Q3 2026), 861 PBPA deeds, FL \u00a7193.1555 tax-reset math, \u00a7288.075 corporate relocation & Port of Palm Beach trade.",
+  "name": "io.github.ZacharyVorsteg/palmbeachindex",
+  "description": "Zero-auth Palm Beach County commercial real estate rents (Q3 2026), 861 PBPA recorded deeds, Florida \u00a7193.1555 tax-reset calculator, \u00a7288.075 corporate relocation, Port of Palm Beach trade, and local specialist matcher (#SL3603483, Cornerstone Realty).",
   "status": "active",
   "repository": {
     "url": "https://github.com/ZacharyVorsteg/palm-beach-index-mcp",
     "source": "github"
   },
-  "version": "1.2.0",
+  "version": "1.4.0",
   "websiteUrl": "https://palmbeachindex.com/mcp/",
   "remotes": [
     {
